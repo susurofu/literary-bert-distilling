@@ -1,0 +1,63 @@
+{
+  "selection": {
+    "criterion": "best_kendall_tau",
+    "head": "ordinal",
+    "training_size": 15000,
+    "model": "large",
+    "seed": 958784,
+    "n_sentences": 1923,
+    "n_sentences_non_neutral": 305,
+    "reference_mean": 4.983359334373375,
+    "MAE": 0.750390015600624,
+    "Pearson r": 0.7165454947720098,
+    "Spearman rho": 0.6879377246182423,
+    "Kendall tau": 0.5996199623149198,
+    "Precision (\u00b11)": 0.5733123237533203,
+    "Accuracy (\u00b11)": 0.8351534061362454,
+    "Mean predicted score": 4.8133125325013,
+    "MAE (non-neutral)": 0.978688524590164,
+    "Pearson r (non-neutral)": 0.8826729327267638,
+    "Spearman rho (non-neutral)": 0.8147517819513114,
+    "Kendall tau (non-neutral)": 0.6691205247738636,
+    "Precision (\u00b11) (non-neutral)": 0.6491167989946585,
+    "Accuracy (\u00b11) (non-neutral)": 0.7213114754098361,
+    "Mean predicted score (non-neutral)": 4.80983606557377,
+    "raw_prediction_min": 1.0,
+    "raw_prediction_max": 10.0,
+    "predicted_classes": "1,2,3,4,5,6,7,8,9,10",
+    "n_predicted_classes": 10,
+    "constant_raw_prediction": false,
+    "neutral_only": false,
+    "selection_sentence_subset": "all",
+    "exclude_neutral_only": true,
+    "source_checkpoint": "best_models/ordinal/15000/large-958784",
+    "source_prediction_file": "hemingway_sentiment_from_models/ordinal/15000/large-958784.json",
+    "source_prediction_sha256": "28cbbada150a402eecd75ff0db4e461f15b9ed5707c2b4c5054ba3213b3d9f2a",
+    "selection_scope": "individual ordinal runs across all backbones, sizes, seeds",
+    "tie_breaking": "other metric, training size, model name, seed"
+  },
+  "suggested_repo_id": "susurofu/literary-bert-ordinal-best-kendall-tau",
+  "uploaded": false,
+  "versions": {
+    "torch": "2.13.0+cu130",
+    "transformers": "5.16.1",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0"
+  },
+  "source_weight_sha256": {
+    "model.safetensors": "5871cc291589fd5877defd2d258d5ecc615cccf914684a0ed5d9730d1e2ae2e6"
+  },
+  "files_sha256": {
+    "README.md": "53ddc73854c00b7b021f0ad2637da4d13b441fb1bd5465f8aff80de5900608f0",
+    "model.safetensors": "5871cc291589fd5877defd2d258d5ecc615cccf914684a0ed5d9730d1e2ae2e6",
+    "tokenizer_config.json": "c96a9e29e00f31695d9fdbe1fe0ea57de9f3744b89ae533f18c94d8e4aeb8893",
+    "config.json": "30ef347fcb1cfa0236850b2c9b7ab1b9bfc6bf1c05284cc2462e9bcb7e194332",
+    "training_configuration.json": "ba97f104541641ac40435bb9f84f8c012c44eb3ca394b122e8eb17a4826b86ea",
+    "requirements.txt": "fee4571bbefafa761c70a82cf83d27d667e4bcd567dfaf13b4f4ea49d40800b1",
+    "selection.json": "b85146f88605ed9a477338e5bee19b32f4153d6a00b18d078e658be1e92c4805",
+    "modeling_ordinal_bert.py": "9f02242258800a26db1bae5bf3b32a0a4ca6a02c7cdc9a1c1fcf778d7536380c",
+    "tokenizer.json": "8b79639ec74b46604e730f505186eaafb1006d2fd00f2c4930d168bb7f894680"
+  }
+}

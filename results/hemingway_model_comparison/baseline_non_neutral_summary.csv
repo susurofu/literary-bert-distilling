@@ -1,0 +1,22 @@
+head,training_size,model,n_expected,n_available,n_missing,missing_seeds,n_sentences,n_sentences_non_neutral,n_neutral_only,n_excluded,n_retained,seed_subset,n_selected,sentence_subset,n_evaluated_sentences,metric,confidence,n,mean,sd,ci_low,ci_high,n_undefined
+baseline,0,Gemma 4 31B (teacher model),1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,MAE,0.95,1,1.116393442622951,,,,0
+baseline,0,Gemma 4 31B (teacher model),1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Pearson r,0.95,1,0.884827285497439,,,,0
+baseline,0,Gemma 4 31B (teacher model),1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Spearman rho,0.95,1,0.7907486848306886,,,,0
+baseline,0,Gemma 4 31B (teacher model),1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Kendall tau,0.95,1,0.6456298133853196,,,,0
+baseline,0,Gemma 4 31B (teacher model),1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Precision (±1),0.95,1,0.599044499044499,,,,0
+baseline,0,Gemma 4 31B (teacher model),1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Accuracy (±1),0.95,1,0.6426229508196721,,,,0
+baseline,0,Gemma 4 31B (teacher model),1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Mean predicted score,0.95,1,4.826229508196722,,,,0
+baseline,0,twt_roberta,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,MAE,0.95,1,1.6557242932503309,,,,0
+baseline,0,twt_roberta,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Pearson r,0.95,1,0.7965645837950786,,,,0
+baseline,0,twt_roberta,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Spearman rho,0.95,1,0.7446531348412927,,,,0
+baseline,0,twt_roberta,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Kendall tau,0.95,1,0.5731175367670881,,,,0
+baseline,0,twt_roberta,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Precision (±1),0.95,1,0.5385890381420905,,,,0
+baseline,0,twt_roberta,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Accuracy (±1),0.95,1,0.4918032786885246,,,,0
+baseline,0,twt_roberta,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Mean predicted score,0.95,1,5.314925647883125,,,,0
+baseline,0,twt_roberta_xlm,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,MAE,0.95,1,1.6126520484525597,,,,0
+baseline,0,twt_roberta_xlm,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Pearson r,0.95,1,0.8379163572842379,,,,0
+baseline,0,twt_roberta_xlm,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Spearman rho,0.95,1,0.7746644328487433,,,,0
+baseline,0,twt_roberta_xlm,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Kendall tau,0.95,1,0.5938077278471557,,,,0
+baseline,0,twt_roberta_xlm,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Precision (±1),0.95,1,0.4588017994922352,,,,0
+baseline,0,twt_roberta_xlm,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Accuracy (±1),0.95,1,0.46885245901639344,,,,0
+baseline,0,twt_roberta_xlm,1,1,0,,1923,305,0,0,1,all,1,non-neutral,305,Mean predicted score,0.95,1,4.822531151645655,,,,0

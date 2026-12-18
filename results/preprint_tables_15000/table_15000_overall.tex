@@ -1,0 +1,46 @@
+% Requires \usepackage{booktabs,graphicx} in the preamble.
+\providecommand{\modelmetric}[3]{\shortstack{$#1$\\{\scriptsize$[#2,\,#3]$}}}
+\providecommand{\modelpoint}[1]{\shortstack{$#1$\\{\scriptsize ---}}}
+\providecommand{\modelundefined}{\shortstack{---\\{\scriptsize ---}}}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lc*{6}{c}}
+\toprule
+Backbone (head) & $S$ & MAE $\downarrow$ & Pearson $r$ $\uparrow$ & Spearman $\rho$ $\uparrow$ & Kendall $\tau$ $\uparrow$ & Prec.\ $(\pm1)$ $\uparrow$ & Acc.\ $(\pm1)$ $\uparrow$ \\
+\midrule
+large (ordinal) & 20 & \modelmetric{0.757}{0.751}{0.763} & \modelmetric{0.714}{0.712}{0.717} & \modelmetric{\mathbf{0.678}}{0.675}{0.681} & \modelmetric{\mathbf{0.592}}{0.589}{0.594} & \modelmetric{\mathbf{0.571}}{0.564}{0.578} & \modelmetric{\mathbf{0.835}}{0.833}{0.837} \\
+large (classifier) & 20 & \modelmetric{0.785}{0.773}{0.797} & \modelmetric{0.701}{0.698}{0.704} & \modelmetric{0.663}{0.660}{0.667} & \modelmetric{0.579}{0.576}{0.582} & \modelmetric{0.553}{0.548}{0.559} & \modelmetric{0.809}{0.803}{0.815} \\
+large (regression) & 19 & \modelmetric{\mathbf{0.748}}{0.736}{0.760} & \modelmetric{\mathbf{0.722}}{0.718}{0.727} & \modelmetric{\mathbf{0.678}}{0.675}{0.681} & \modelmetric{0.546}{0.543}{0.550} & \modelmetric{0.570}{0.558}{0.581} & \modelmetric{0.833}{0.828}{0.838} \\
+\midrule
+base (ordinal) & 20 & \modelmetric{0.813}{0.805}{0.822} & \modelmetric{0.694}{0.692}{0.696} & \modelmetric{0.651}{0.648}{0.654} & \modelmetric{\mathbf{0.562}}{0.559}{0.565} & \modelmetric{0.565}{0.556}{0.574} & \modelmetric{0.821}{0.817}{0.825} \\
+base (classifier) & 20 & \modelmetric{0.813}{0.802}{0.825} & \modelmetric{0.682}{0.680}{0.685} & \modelmetric{0.639}{0.635}{0.643} & \modelmetric{0.558}{0.554}{0.562} & \modelmetric{0.584}{0.571}{0.596} & \modelmetric{0.792}{0.787}{0.796} \\
+base (regression) & 20 & \modelmetric{\mathbf{0.769}}{0.757}{0.780} & \modelmetric{\mathbf{0.709}}{0.706}{0.712} & \modelmetric{\mathbf{0.659}}{0.654}{0.663} & \modelmetric{0.529}{0.524}{0.533} & \modelmetric{\mathbf{0.607}}{0.601}{0.613} & \modelmetric{\mathbf{0.829}}{0.824}{0.835} \\
+\midrule
+medium (ordinal) & 20 & \modelmetric{0.796}{0.770}{0.821} & \modelmetric{\mathbf{0.636}}{0.632}{0.641} & \modelmetric{\mathbf{0.586}}{0.581}{0.590} & \modelmetric{\mathbf{0.503}}{0.498}{0.507} & \modelmetric{0.604}{0.588}{0.619} & \modelmetric{0.823}{0.812}{0.833} \\
+medium (classifier) & 20 & \modelmetric{0.888}{0.863}{0.913} & \modelmetric{0.593}{0.587}{0.599} & \modelmetric{0.545}{0.535}{0.554} & \modelmetric{0.476}{0.468}{0.483} & \modelmetric{0.524}{0.505}{0.542} & \modelmetric{0.762}{0.750}{0.773} \\
+medium (regression) & 20 & \modelmetric{\mathbf{0.756}}{0.742}{0.770} & \modelmetric{0.629}{0.623}{0.634} & \modelmetric{0.576}{0.570}{0.582} & \modelmetric{0.454}{0.449}{0.459} & \modelmetric{\mathbf{0.609}}{0.597}{0.620} & \modelmetric{\mathbf{0.828}}{0.822}{0.833} \\
+\midrule
+small (ordinal) & 20 & \modelmetric{0.797}{0.779}{0.814} & \modelmetric{0.600}{0.595}{0.605} & \modelmetric{0.541}{0.536}{0.546} & \modelmetric{\mathbf{0.463}}{0.459}{0.468} & \modelmetric{\mathbf{0.627}}{0.612}{0.641} & \modelmetric{\mathbf{0.828}}{0.819}{0.836} \\
+small (classifier) & 20 & \modelmetric{0.892}{0.873}{0.910} & \modelmetric{0.554}{0.549}{0.558} & \modelmetric{0.499}{0.493}{0.506} & \modelmetric{0.440}{0.435}{0.445} & \modelmetric{0.501}{0.474}{0.528} & \modelmetric{0.763}{0.754}{0.772} \\
+small (regression) & 20 & \modelmetric{\mathbf{0.771}}{0.759}{0.783} & \modelmetric{\mathbf{0.605}}{0.601}{0.609} & \modelmetric{\mathbf{0.542}}{0.536}{0.547} & \modelmetric{0.425}{0.420}{0.429} & \modelmetric{0.612}{0.600}{0.624} & \modelmetric{\mathbf{0.828}}{0.823}{0.833} \\
+\midrule
+mini (ordinal) & 20 & \modelmetric{0.789}{0.769}{0.808} & \modelmetric{\mathbf{0.587}}{0.584}{0.590} & \modelmetric{\mathbf{0.517}}{0.514}{0.520} & \modelmetric{\mathbf{0.441}}{0.438}{0.444} & \modelmetric{0.662}{0.641}{0.684} & \modelmetric{0.829}{0.821}{0.837} \\
+mini (classifier) & 20 & \modelmetric{0.857}{0.842}{0.872} & \modelmetric{0.494}{0.483}{0.504} & \modelmetric{0.421}{0.409}{0.433} & \modelmetric{0.376}{0.365}{0.387} & \modelmetric{0.547}{0.527}{0.566} & \modelmetric{0.791}{0.785}{0.798} \\
+mini (regression) & 20 & \modelmetric{\mathbf{0.696}}{0.686}{0.706} & \modelmetric{0.470}{0.462}{0.478} & \modelmetric{0.483}{0.477}{0.488} & \modelmetric{0.375}{0.371}{0.380} & \modelmetric{\mathbf{0.678}}{0.649}{0.706} & \modelmetric{\mathbf{0.871}}{0.866}{0.875} \\
+\midrule
+Gemma 4 31B (teacher) & --- & \modelpoint{0.822} & \modelpoint{0.711} & \modelpoint{0.690} & \modelpoint{0.604} & \modelpoint{0.525} & \modelpoint{0.792} \\
+\texttt{twt\_roberta} & --- & \modelpoint{0.972} & \modelpoint{0.630} & \modelpoint{0.568} & \modelpoint{0.497} & \modelpoint{0.443} & \modelpoint{0.814} \\
+\texttt{twt\_roberta\_xlm} & --- & \modelpoint{1.261} & \modelpoint{0.626} & \modelpoint{0.593} & \modelpoint{0.505} & \modelpoint{0.349} & \modelpoint{0.598} \\
+\midrule
+Constant neutral ($\hat{y}=5$) & --- & \modelpoint{0.597} & \modelundefined & \modelundefined & \modelundefined & \modelpoint{0.917} & \modelpoint{0.917} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Performance at the 15{,}000 training-size label on all Hemingway sentences ($n=1{,}923$). Each trained-model cell shows the seed mean above its 95\% Student-$t$ confidence interval. Trained-model runs whose predictions are confined to rounded classes 4--6 are excluded; only large (regression) has $S=19$, and every other trained configuration has $S=20$. Lower MAE and higher other metrics are better. Bold marks the best displayed mean among the three heads within each backbone (ties at three decimals share bold); it does not indicate statistical significance. Fixed baselines have no seed interval. Correlations are undefined for the constant-score-5 baseline. MAE and correlations use original scores; $\pm1$ metrics use rounded labels clipped to $[1,10]$. RoBERTa scores are min--max scaled to $[1,10]$ over the complete corpus.}
+\label{tab:heads-15000-overall-filtered}
+\end{table*}

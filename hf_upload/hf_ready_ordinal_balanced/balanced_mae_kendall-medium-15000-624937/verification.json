@@ -1,0 +1,11 @@
+{
+  "offline_auto_model_load": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "max_logit_difference": 0.0,
+  "sample_labels": [
+    9,
+    2
+  ],
+  "matches_original_head": true
+}

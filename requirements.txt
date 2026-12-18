@@ -1,0 +1,42 @@
+jupyterlab==4.6.3
+ipywidgets==8.1.9
+ipykernel==7.3.0
+
+jupyterlab-nvidia-nsight==1.0.1
+jupyterlab_nvdashboard==0.15.0
+
+# DL
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.13.0+cu130
+torchvision==0.28.0+cu130
+accelerate==1.14.0
+transformers==5.16.1
+datasets==5.0.1
+diffusers==0.40.0
+peft==0.20.0
+trl==1.10.0
+safetensors==0.8.0
+
+# Traditional ML
+scikit-learn==1.9.0
+xgboost==3.4.1
+lightgbm==4.7.0
+
+# Data Processing
+numpy==2.5.2
+pandas==3.0.5
+polars==1.44.1
+dask==2026.8.0
+albumentations==2.0.8
+opencv-python-headless==5.0.0.93
+
+# Visualization
+matplotlib==3.11.1
+seaborn==0.13.2
+plotly==7.0.0
+
+# Others
+tqdm==4.70.0
+pillow==12.3.0
+huggingface_hub==1.28.0
+bitsandbytes==0.50.1

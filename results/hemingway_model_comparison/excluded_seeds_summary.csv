@@ -1,0 +1,631 @@
+head,training_size,model,n_expected,n_available,n_missing,missing_seeds,n_sentences,n_sentences_non_neutral,n_neutral_only,n_excluded,n_retained,seed_subset,n_selected,sentence_subset,n_evaluated_sentences,metric,confidence,n,mean,sd,ci_low,ci_high,n_undefined
+ordinal,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,1000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,1000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,1000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,1000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,1000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,1000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,1000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,1000,medium,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,MAE,0.95,1,0.6068642745709828,,,,0
+ordinal,1000,medium,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Pearson r,0.95,1,0.28155575603207494,,,,0
+ordinal,1000,medium,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Spearman rho,0.95,1,0.2980488621951746,,,,0
+ordinal,1000,medium,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Kendall tau,0.95,1,0.263679031231765,,,,0
+ordinal,1000,medium,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Precision (±1),0.95,1,0.8852592410949706,,,,0
+ordinal,1000,medium,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Accuracy (±1),0.95,1,0.9126365054602185,,,,0
+ordinal,1000,medium,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Mean predicted score,0.95,1,4.8798751950078,,,,0
+ordinal,1000,small,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,MAE,0.95,4,0.6232449297971918,0.02677812597927334,0.5806349557546043,0.6658549038397793,0
+ordinal,1000,small,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Pearson r,0.95,4,0.18870535756828216,0.11525563533759135,0.005307922146628202,0.3721027929899361,0
+ordinal,1000,small,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Spearman rho,0.95,4,0.19568651723480746,0.11500958028059191,0.012680610316675694,0.37869242415293924,0
+ordinal,1000,small,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Kendall tau,0.95,4,0.1726362707457542,0.1008732977581664,0.012124343869596182,0.33314819762191217,0
+ordinal,1000,small,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Precision (±1),0.95,4,0.8802197830396747,0.054004901085148306,0.7942859340768386,0.9661536320025109,0
+ordinal,1000,small,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Accuracy (±1),0.95,4,0.906526261050442,0.007431932359831722,0.8947003982106074,0.9183521238902765,0
+ordinal,1000,small,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Mean predicted score,0.95,4,4.914326573062922,0.06290944339429476,4.814223610214091,5.014429535911754,0
+ordinal,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,MAE,0.95,20,0.6083203328133125,0.021174222106940158,0.5984104918225296,0.6182301738040955,0
+ordinal,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Pearson r,0.95,13,0.1981305588687128,0.13193672184325836,0.11840199580207557,0.27785912193535006,7
+ordinal,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Spearman rho,0.95,13,0.19911736769691674,0.13097476596972077,0.11997010874682242,0.27826462664701107,7
+ordinal,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Kendall tau,0.95,13,0.17570529532379006,0.1145800062555128,0.10646529051473369,0.24494530013284643,7
+ordinal,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Precision (±1),0.95,20,0.8647365862018745,0.0579407306951208,0.8376194895180618,0.8918536828856873,0
+ordinal,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Accuracy (±1),0.95,20,0.9106604264170567,0.00938406468306024,0.9062685489546082,0.9150523038795052,0
+ordinal,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Mean predicted score,0.95,20,4.945033801352054,0.07701744698584446,4.908988526616997,4.98107907608711,0
+ordinal,1000,tiny,20,20,0,,1923,305,18,18,2,excluded,18,all,1923,MAE,0.95,18,0.6018374068296064,0.020721914471578333,0.5915326411945161,0.6121421724646967,0
+ordinal,1000,tiny,20,20,0,,1923,305,18,18,2,excluded,18,all,1923,Pearson r,0.95,2,0.18210836391782087,0.20549808994249918,-1.6642187207790773,2.028435448614719,16
+ordinal,1000,tiny,20,20,0,,1923,305,18,18,2,excluded,18,all,1923,Spearman rho,0.95,2,0.1765301843227623,0.19774317097476135,-1.6001217178273277,1.9531820864728522,16
+ordinal,1000,tiny,20,20,0,,1923,305,18,18,2,excluded,18,all,1923,Kendall tau,0.95,2,0.1536814379131609,0.17100897865421866,-1.3827732761135487,1.6901361519398708,16
+ordinal,1000,tiny,20,20,0,,1923,305,18,18,2,excluded,18,all,1923,Precision (±1),0.95,18,0.9156476217664178,0.018120192853533817,0.906636661853693,0.9246585816791426,0
+ordinal,1000,tiny,20,20,0,,1923,305,18,18,2,excluded,18,all,1923,Accuracy (±1),0.95,18,0.9147743687525279,0.008579905474615753,0.9105076821387785,0.9190410553662773,0
+ordinal,1000,tiny,20,20,0,,1923,305,18,18,2,excluded,18,all,1923,Mean predicted score,0.95,18,4.991101866296875,0.037881561780169756,4.972263808810862,5.009939923782888,0
+ordinal,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,5000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,5000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,5000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,5000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,5000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,5000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,5000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+ordinal,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+ordinal,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+ordinal,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+ordinal,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+ordinal,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+ordinal,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+ordinal,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,1000,large,20,20,0,,1923,305,6,6,14,excluded,6,all,1923,MAE,0.95,6,0.6193137182522366,0.019790573712956082,0.5985447848638719,0.6400826516406013,0
+regression,1000,large,20,20,0,,1923,305,6,6,14,excluded,6,all,1923,Pearson r,0.95,6,0.055320493158729465,0.0822248837989454,-0.03096923038618974,0.14161021670364868,0
+regression,1000,large,20,20,0,,1923,305,6,6,14,excluded,6,all,1923,Spearman rho,0.95,6,0.05986878087382606,0.08674912667213133,-0.031168844385759877,0.150906406133412,0
+regression,1000,large,20,20,0,,1923,305,6,6,14,excluded,6,all,1923,Kendall tau,0.95,6,0.04376319231665495,0.06307899942697773,-0.022434157810993845,0.10996054244430375,0
+regression,1000,large,20,20,0,,1923,305,6,6,14,excluded,6,all,1923,Precision (±1),0.95,6,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+regression,1000,large,20,20,0,,1923,305,6,6,14,excluded,6,all,1923,Accuracy (±1),0.95,6,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+regression,1000,large,20,20,0,,1923,305,6,6,14,excluded,6,all,1923,Mean predicted score,0.95,6,4.995833939831517,0.07130221003429195,4.921006859418182,5.070661020244851,0
+regression,1000,base,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,MAE,0.95,1,0.6305712391421378,,,,0
+regression,1000,base,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Pearson r,0.95,1,0.14405575254030506,,,,0
+regression,1000,base,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Spearman rho,0.95,1,0.17055432071489163,,,,0
+regression,1000,base,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Kendall tau,0.95,1,0.1241206697995817,,,,0
+regression,1000,base,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Precision (±1),0.95,1,0.9167966718668746,,,,0
+regression,1000,base,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Accuracy (±1),0.95,1,0.9167966718668746,,,,0
+regression,1000,base,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Mean predicted score,0.95,1,5.080763570108082,,,,0
+regression,1000,medium,20,20,0,,1923,305,7,7,13,excluded,7,all,1923,MAE,0.95,7,0.6108568623838005,0.007052729456956184,0.6043341755314973,0.6173795492361038,0
+regression,1000,medium,20,20,0,,1923,305,7,7,13,excluded,7,all,1923,Pearson r,0.95,7,0.06660077633148977,0.08397585112149729,-0.011063932539615795,0.14426548520259533,0
+regression,1000,medium,20,20,0,,1923,305,7,7,13,excluded,7,all,1923,Spearman rho,0.95,7,0.06986699972492363,0.08762676504762903,-0.011174241368239995,0.15090824081808726,0
+regression,1000,medium,20,20,0,,1923,305,7,7,13,excluded,7,all,1923,Kendall tau,0.95,7,0.05084406722551978,0.06352232055437965,-0.007904280862493937,0.1095924153135335,0
+regression,1000,medium,20,20,0,,1923,305,7,7,13,excluded,7,all,1923,Precision (±1),0.95,7,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+regression,1000,medium,20,20,0,,1923,305,7,7,13,excluded,7,all,1923,Accuracy (±1),0.95,7,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+regression,1000,medium,20,20,0,,1923,305,7,7,13,excluded,7,all,1923,Mean predicted score,0.95,7,4.9814605406830665,0.03371388313162087,4.950280399209496,5.012640682156637,0
+regression,1000,small,20,20,0,,1923,305,9,9,11,excluded,9,all,1923,MAE,0.95,9,0.6205219646504994,0.020156884632681962,0.6050280115452333,0.6360159177557654,0
+regression,1000,small,20,20,0,,1923,305,9,9,11,excluded,9,all,1923,Pearson r,0.95,9,0.2231688978370977,0.08732575319172847,0.15604438184711628,0.2902934138270791,0
+regression,1000,small,20,20,0,,1923,305,9,9,11,excluded,9,all,1923,Spearman rho,0.95,9,0.2264268410763617,0.09097091222441557,0.15650040781876257,0.29635327433396086,0
+regression,1000,small,20,20,0,,1923,305,9,9,11,excluded,9,all,1923,Kendall tau,0.95,9,0.16631729721854419,0.06733733720980206,0.11455723786539723,0.21807735657169114,0
+regression,1000,small,20,20,0,,1923,305,9,9,11,excluded,9,all,1923,Precision (±1),0.95,9,0.8875158557720518,0.06953988353207861,0.8340627694431887,0.940968942100915,0
+regression,1000,small,20,20,0,,1923,305,9,9,11,excluded,9,all,1923,Accuracy (±1),0.95,9,0.9149477090194718,0.005546888542208343,0.9106839930475221,0.9192114249914214,0
+regression,1000,small,20,20,0,,1923,305,9,9,11,excluded,9,all,1923,Mean predicted score,0.95,9,4.945440460547712,0.09610679545717943,4.871566237965886,5.019314683129537,0
+regression,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,MAE,0.95,20,0.9828878283624654,0.13232514820242253,0.920957752672082,1.0448179040528487,0
+regression,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Pearson r,0.95,20,0.03731700631482478,0.04710494060409182,0.015271215498555653,0.0593627971310939,0
+regression,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Spearman rho,0.95,20,0.04879995037647595,0.0481581389223133,0.026261247574461955,0.07133865317848995,0
+regression,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Kendall tau,0.95,20,0.03552404640943102,0.03486981445911345,0.019204470893376666,0.051843621925485375,0
+regression,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Precision (±1),0.95,20,0.7144036547568475,0.058403283636523945,0.6870700766327261,0.7417372328809689,0
+regression,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Accuracy (±1),0.95,20,0.7172646905876237,0.0661353743454321,0.6863123826199877,0.7482169985552596,0
+regression,1000,mini,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Mean predicted score,0.95,20,4.251115759505125,0.20842235773694992,4.153571093464229,4.348660425546021,0
+regression,1000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,1000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,1000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,1000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,1000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,1000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,1000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,5000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,MAE,0.95,1,0.6304034442871855,,,,0
+regression,5000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Pearson r,0.95,1,0.10189836270470386,,,,0
+regression,5000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Spearman rho,0.95,1,0.11572272361582335,,,,0
+regression,5000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Kendall tau,0.95,1,0.08458404537143412,,,,0
+regression,5000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Precision (±1),0.95,1,0.9167966718668746,,,,0
+regression,5000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Accuracy (±1),0.95,1,0.9167966718668746,,,,0
+regression,5000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Mean predicted score,0.95,1,5.0789939733575675,,,,0
+regression,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,5000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,5000,tiny,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,MAE,0.95,20,1.07362177042185,0.09254811570643472,1.030307918984222,1.1169356218594781,0
+regression,5000,tiny,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Pearson r,0.95,20,-0.001841802078585282,0.0271091137301096,-0.014529257849552344,0.010845653692381779,0
+regression,5000,tiny,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Spearman rho,0.95,20,0.0023437607505399096,0.028696068517997164,-0.011086412723495583,0.015773934224575403,0
+regression,5000,tiny,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Kendall tau,0.95,20,0.0018138977182427947,0.020791308982121278,-0.007916734413717626,0.011544529850203216,0
+regression,5000,tiny,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Precision (±1),0.95,20,0.7015715361075452,0.025865513269196387,0.689466103268116,0.7136769689469744,0
+regression,5000,tiny,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Accuracy (±1),0.95,20,0.7016120644825794,0.02604676167238444,0.6894218047793176,0.7138023241858412,0
+regression,5000,tiny,20,20,0,,1923,305,20,20,0,excluded,20,all,1923,Mean predicted score,0.95,20,4.108837396231903,0.1348738382232915,4.045714496894254,4.171960295569551,0
+regression,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,10000,tiny,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,MAE,0.95,16,0.6014702240130086,0.002772684243286787,0.5999927648704254,0.6029476831555919,0
+regression,10000,tiny,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Pearson r,0.95,16,0.17338064295049846,0.08376144267187222,0.12874732072090964,0.21801396518008728,0
+regression,10000,tiny,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Spearman rho,0.95,16,0.18210080850304805,0.08311344081822553,0.13781278208757844,0.22638883491851766,0
+regression,10000,tiny,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Kendall tau,0.95,16,0.1338918855562954,0.06150589750481789,0.1011177062348298,0.16666606487776098,0
+regression,10000,tiny,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Precision (±1),0.95,16,0.9193954230593782,0.0103950047700139,0.9138563160110948,0.9249345301076615,0
+regression,10000,tiny,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Accuracy (±1),0.95,16,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+regression,10000,tiny,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Mean predicted score,0.95,16,4.982228439206328,0.023901346867091076,4.969492310476799,4.994964567935858,0
+regression,15000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,MAE,0.95,1,0.618387100787071,,,,0
+regression,15000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Pearson r,0.95,1,0.1992566477817613,,,,0
+regression,15000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Spearman rho,0.95,1,0.19769050453799858,,,,0
+regression,15000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Kendall tau,0.95,1,0.14581965633469507,,,,0
+regression,15000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Precision (±1),0.95,1,0.9167966718668746,,,,0
+regression,15000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Accuracy (±1),0.95,1,0.9167966718668746,,,,0
+regression,15000,large,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Mean predicted score,0.95,1,5.0495343017379755,,,,0
+regression,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,20000,large,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,MAE,0.95,2,0.6113839244941714,0.018735331713656253,0.4430536475880288,0.7797142014003141,0
+regression,20000,large,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Pearson r,0.95,2,0.054024497521069526,0.11845212640606795,-1.01022563387752,1.118274628919659,0
+regression,20000,large,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Spearman rho,0.95,2,0.06102642839393464,0.11565933565987255,-0.9781314736898507,1.10018433047772,0
+regression,20000,large,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Kendall tau,0.95,2,0.045254593536711796,0.08584273569549326,-0.7260117865226594,0.816520973596083,0
+regression,20000,large,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Precision (±1),0.95,2,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+regression,20000,large,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Accuracy (±1),0.95,2,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+regression,20000,large,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Mean predicted score,0.95,2,4.966754221879004,0.04324647824285734,4.578200030840611,5.355308412917397,0
+regression,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+regression,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+regression,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+regression,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+regression,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+regression,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+regression,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+regression,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,1000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,1000,base,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,MAE,0.95,2,0.5969838793551742,0.0,0.5969838793551742,0.5969838793551742,0
+classifier,1000,base,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Pearson r,0.95,0,,,,,2
+classifier,1000,base,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Spearman rho,0.95,0,,,,,2
+classifier,1000,base,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Kendall tau,0.95,0,,,,,2
+classifier,1000,base,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Precision (±1),0.95,2,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,base,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Accuracy (±1),0.95,2,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,base,20,20,0,,1923,305,2,2,18,excluded,2,all,1923,Mean predicted score,0.95,2,5.0,0.0,5.0,5.0,0
+classifier,1000,medium,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,MAE,0.95,4,0.5969838793551742,0.0,0.5969838793551742,0.5969838793551742,0
+classifier,1000,medium,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Pearson r,0.95,0,,,,,4
+classifier,1000,medium,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Spearman rho,0.95,0,,,,,4
+classifier,1000,medium,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Kendall tau,0.95,0,,,,,4
+classifier,1000,medium,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Precision (±1),0.95,4,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,medium,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Accuracy (±1),0.95,4,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,medium,20,20,0,,1923,305,4,4,16,excluded,4,all,1923,Mean predicted score,0.95,4,5.0,0.0,5.0,5.0,0
+classifier,1000,small,20,20,0,,1923,305,8,8,12,excluded,8,all,1923,MAE,0.95,8,0.5969838793551742,0.0,0.5969838793551742,0.5969838793551742,0
+classifier,1000,small,20,20,0,,1923,305,8,8,12,excluded,8,all,1923,Pearson r,0.95,0,,,,,8
+classifier,1000,small,20,20,0,,1923,305,8,8,12,excluded,8,all,1923,Spearman rho,0.95,0,,,,,8
+classifier,1000,small,20,20,0,,1923,305,8,8,12,excluded,8,all,1923,Kendall tau,0.95,0,,,,,8
+classifier,1000,small,20,20,0,,1923,305,8,8,12,excluded,8,all,1923,Precision (±1),0.95,8,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,small,20,20,0,,1923,305,8,8,12,excluded,8,all,1923,Accuracy (±1),0.95,8,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,small,20,20,0,,1923,305,8,8,12,excluded,8,all,1923,Mean predicted score,0.95,8,5.0,0.0,5.0,5.0,0
+classifier,1000,mini,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,MAE,0.95,16,0.5969838793551742,0.0,0.5969838793551742,0.5969838793551742,0
+classifier,1000,mini,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Pearson r,0.95,0,,,,,16
+classifier,1000,mini,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Spearman rho,0.95,0,,,,,16
+classifier,1000,mini,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Kendall tau,0.95,0,,,,,16
+classifier,1000,mini,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Precision (±1),0.95,16,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,mini,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Accuracy (±1),0.95,16,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,mini,20,20,0,,1923,305,16,16,4,excluded,16,all,1923,Mean predicted score,0.95,16,5.0,0.0,5.0,5.0,0
+classifier,1000,tiny,20,20,0,,1923,305,11,11,9,excluded,11,all,1923,MAE,0.95,11,0.5969838793551742,0.0,0.5969838793551742,0.5969838793551742,0
+classifier,1000,tiny,20,20,0,,1923,305,11,11,9,excluded,11,all,1923,Pearson r,0.95,0,,,,,11
+classifier,1000,tiny,20,20,0,,1923,305,11,11,9,excluded,11,all,1923,Spearman rho,0.95,0,,,,,11
+classifier,1000,tiny,20,20,0,,1923,305,11,11,9,excluded,11,all,1923,Kendall tau,0.95,0,,,,,11
+classifier,1000,tiny,20,20,0,,1923,305,11,11,9,excluded,11,all,1923,Precision (±1),0.95,11,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,tiny,20,20,0,,1923,305,11,11,9,excluded,11,all,1923,Accuracy (±1),0.95,11,0.9167966718668746,0.0,0.9167966718668746,0.9167966718668746,0
+classifier,1000,tiny,20,20,0,,1923,305,11,11,9,excluded,11,all,1923,Mean predicted score,0.95,11,5.0,0.0,5.0,5.0,0
+classifier,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,5000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,5000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,5000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,5000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,5000,mini,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,MAE,0.95,1,0.5969838793551742,,,,0
+classifier,5000,mini,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Pearson r,0.95,0,,,,,1
+classifier,5000,mini,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Spearman rho,0.95,0,,,,,1
+classifier,5000,mini,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Kendall tau,0.95,0,,,,,1
+classifier,5000,mini,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Precision (±1),0.95,1,0.9167966718668746,,,,0
+classifier,5000,mini,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Accuracy (±1),0.95,1,0.9167966718668746,,,,0
+classifier,5000,mini,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Mean predicted score,0.95,1,5.0,,,,0
+classifier,5000,tiny,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,MAE,0.95,1,0.5969838793551742,,,,0
+classifier,5000,tiny,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Pearson r,0.95,0,,,,,1
+classifier,5000,tiny,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Spearman rho,0.95,0,,,,,1
+classifier,5000,tiny,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Kendall tau,0.95,0,,,,,1
+classifier,5000,tiny,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Precision (±1),0.95,1,0.9167966718668746,,,,0
+classifier,5000,tiny,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Accuracy (±1),0.95,1,0.9167966718668746,,,,0
+classifier,5000,tiny,20,20,0,,1923,305,1,1,19,excluded,1,all,1923,Mean predicted score,0.95,1,5.0,,,,0
+classifier,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,10000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,10000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,10000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,10000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,10000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,10000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,15000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,15000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,15000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,15000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,15000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,15000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,20000,large,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,20000,base,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,20000,medium,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,20000,small,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,20000,mini,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0
+classifier,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,MAE,0.95,0,,,,,0
+classifier,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Pearson r,0.95,0,,,,,0
+classifier,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Spearman rho,0.95,0,,,,,0
+classifier,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Kendall tau,0.95,0,,,,,0
+classifier,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Precision (±1),0.95,0,,,,,0
+classifier,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Accuracy (±1),0.95,0,,,,,0
+classifier,20000,tiny,20,20,0,,1923,305,0,0,20,excluded,0,all,1923,Mean predicted score,0.95,0,,,,,0

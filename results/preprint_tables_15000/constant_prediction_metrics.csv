@@ -1,0 +1,3 @@
+sentence_subset,n_sentences,constant_prediction,MAE,rounded_precision_within_one,rounded_accuracy_within_one,original_raw_precision_within_one,original_raw_accuracy_within_one
+all,1923,5,0.5969838793551742,0.9167966718668746,0.9167966718668746,0.8413936557462298,0.8413936557462298
+non-neutral,305,5,1.9622950819672131,0.47540983606557374,0.47540983606557374,0.0,0.0
