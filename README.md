@@ -1,7 +1,6 @@
 # Distilling Literary Sentiment from LLM Annotations into an Ordinal BERT Model
 
 This is a repository for a preprint "Distilling Literary Sentiment from LLM Annotations into an Ordinal BERT Model.", the version 2 of this paper.
-The code for version 1 may be found in the separate brach of this repository.
 
 This repo contains:
 1. sentiment_data:
@@ -95,7 +94,7 @@ Models can be accessed via the links below:
 - **BERT-medium**: [`susurofu/literary-ordinal-bert-sentiment-en-medium`](https://huggingface.co/susurofu/literary-ordinal-bert-sentiment-en-medium) (41.7M)
 - **BERT-small**: [`susurofu/literary-ordinal-bert-sentiment-en-small`](https://huggingface.co/susurofu/literary-ordinal-bert-sentiment-en-small) (29.1M)
 - **BERT-mini**: [`susurofu/literary-ordinal-bert-sentiment-en-mini`](https://huggingface.co/susurofu/literary-ordinal-bert-sentiment-en-mini) (11.3M)
-- - **BERT-tiny**: [`susurofu/literary-ordinal-bert-sentiment-en-tiny`](https://huggingface.co/susurofu/literary-ordinal-bert-sentiment-en-tiny) (11.3M)
+- **BERT-tiny**: [`susurofu/literary-ordinal-bert-sentiment-en-tiny`](https://huggingface.co/susurofu/literary-ordinal-bert-sentiment-en-tiny) (11.3M)
 
 
 The model's page contains their evaluation metrics against the annotated Hemingway's novel and popular RoBERTa models.
@@ -107,7 +106,7 @@ This is the extended version of the dataset used in v1.
 
 ## Credentials
 
-The human-annotated sentences of E. Hemingway's *The Old Man and the Sea" and sentiment scores for roberta_twt and roberta_twt_xlm are taken from Yuri Bizzoni and Pascale Feldkamp. 2024. Sentiment
+The human-annotated sentences of E. Hemingway's "The Old Man and the Sea" and sentiment scores for roberta_twt and roberta_twt_xlm are taken from Yuri Bizzoni and Pascale Feldkamp. 2024. Sentiment
 analysis for literary texts: Hemingway as a case-
 study. *Journal of Data Mining & Digital Humanities*,
 NLP4DH:1–20.
